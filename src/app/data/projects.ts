@@ -39,6 +39,23 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'aux-racines',
+    title: {
+      fr: 'Aux racines du changement - Cultiver l’espoir',
+      en: 'At the roots of change - Growing hope',
+    },
+    year: 2026,
+    background: 'img/portfolio/aux-racines.jpg',
+    image: 'img/portfolio/aux-racines.jpg',
+    icon: 'img/camera.png',
+    description: {
+      fr: `Audiovisuel : documentaire sur l’agriculture en France. Réalisation par Camille Portet, montage par Camille Prothin.`,
+      en: `Video: a documentary about farming in France. Directed by Camille Portet, edited by Camille Prothin.`,
+    },
+    link: 'https://youtu.be/yMbC77zM4pM',
+    linkKind: 'video',
+  },
+  {
     id: 'athlete-reve',
     title: {
       fr: 'À vos marques : Athlète quel est ton rêve ?',

@@ -1,5 +1,14 @@
 # Wiki Update Log
 
+## 2026-11-28
+
+* **Work**: New project at the top of `/projets` — "Aux racines du changement -
+  Cultiver l'espoir" (2026 documentary, montage by Camille, réalisation Camille
+  Portet), `https://youtu.be/yMbC77zM4pM`. One object prepended to
+  `src/app/data/projects.ts`; `public/img/portfolio/aux-racines.jpg` (the
+  1280×720 title card) is both card and background until the owner supplies a
+  dedicated background. Build green, 58/58 tests.
+
 ## 2026-08-30
 
 * **Work**: Session 6 closed. The owner reviewed the site and reports roadmap
