@@ -39,23 +39,6 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    id: 'aux-racines',
-    title: {
-      fr: 'Aux racines du changement - Cultiver l’espoir',
-      en: 'At the roots of change - Growing hope',
-    },
-    year: 2026,
-    background: 'img/portfolio/aux-racines.jpg',
-    image: 'img/portfolio/aux-racines.jpg',
-    icon: 'img/camera.png',
-    description: {
-      fr: `Audiovisuel : documentaire sur l’agriculture en France. Réalisation par Camille Portet, montage par Camille Prothin.`,
-      en: `Video: a documentary about farming in France. Directed by Camille Portet, edited by Camille Prothin.`,
-    },
-    link: 'https://youtu.be/yMbC77zM4pM',
-    linkKind: 'video',
-  },
-  {
     id: 'athlete-reve',
     title: {
       fr: 'À vos marques : Athlète quel est ton rêve ?',
@@ -70,6 +53,40 @@ export const PROJECTS: Project[] = [
       en: `Video: a short web documentary about deaf sportswomen from New Caledonia. Directed by Louanne Dronne and Camille Prothin. “Athlete, what is your dream?” is the second episode of the series “On your marks” — watch episode 1: <a href="https://youtu.be/UcOifiVvQrQ?si=8YIsXwBHDpH1YrbO" target="_blank"><u class="text-white">On your marks: Loan Ville, at the edge of performance</u></a>. <br/>Watch episode 2:`,
     },
     link: 'https://www.youtube.com/watch?v=yZl2QbWaGJA',
+    linkKind: 'video',
+  },
+  {
+    id: 'aux-racines',
+    title: {
+      fr: 'Aux racines du changement - Cultiver l’espoir',
+      en: 'At the roots of change - Growing hope',
+    },
+    year: 2026,
+    background: 'img/portfolio/aux-racines.jpg',
+    image: 'img/portfolio/CE-affiche.jpg',
+    icon: 'img/camera.png',
+    description: {
+      fr: `Documentaire sur l’agriculture en France. Montage par Camille Prothin.`,
+      en: `Documentary about farming in France. Edited by Camille Prothin.`,
+    },
+    link: 'https://youtu.be/yMbC77zM4pM',
+    linkKind: 'video',
+  },
+  {
+    id: 'stage-msh',
+    title: {
+      fr: 'Stage MSH SUD - contenu corporate',
+      en: 'At the roots of change - Growing hope',
+    },
+    year: 2026,
+    background: 'img/portfolio/minia_profs.jpg',
+    image: 'img/portfolio/cartocc.jpg',
+    icon: 'img/camera.png',
+    description: {
+      fr: `Vidéos réalisées dans le cadre de mon stage à la MSH SUD pour le projet Cart.Occ et Cart.Occ pédagogique. Prises de vues et Montage par Camille Prothin.`,
+      en: `Videos created during my internship at MSH SUD for the Cart.Occ and Cart.Occ pedagogical projects. Shoot and Edited by Camille Prothin.`,
+    },
+    link: 'https://youtube.com/playlist?list=PLAwX16i3lFzM&si=uuYLt9v1eO1szfkK',
     linkKind: 'video',
   },
   {
